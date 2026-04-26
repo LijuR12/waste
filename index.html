@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div id="loginPage">
+        <div class="loginCard glass">
+            <h2>Login</h2>
+            <input id="u" placeholder="Username">
+            <input id="p" type="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+        </div>
+    </div>
+
+    <!-- APP -->
+    <div id="app">
+
+        <div class="topbar glass">
+            <h3>🏥 Hospital App</h3>
+            <div>
+                <button onclick="toggleMode()">🌙/☀️</button>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <div class="container">
+
+            <div class="sidebar glass">
+                <div onclick="show('doctors')">Doctors</div>
+                <div onclick="show('booking')">Booking</div>
+                <div onclick="show('history')">Bookings</div>
+            </div>
+
+            <div class="main">
+
+                <div id="doctors">
+                    <div id="docList"></div>
+                </div>
+
+                <div id="booking" style="display:none">
+                    <h3 id="selectedDoc"></h3>
+
+                    <input type="date" id="date" onchange="generateSlots()">
+                    <input id="pname" placeholder="Name">
+                    <input id="age" type="number" placeholder="Age">
+                    <textarea id="problem" placeholder="Problem"></textarea>
+
+                    <div id="slots"></div>
+                </div>
+
+                <div id="history" style="display:none">
+                    <div id="historyList"></div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="popup"></div>
+
+        <!-- CHAT -->
+        <div class="chat">
+            <div class="chatHeader">HealthMate ❤️</div>
+            <div class="chatBody" id="chat"></div>
+            <div class="chatInput">
+                <input id="msg" placeholder="Type symptoms...">
+                <button onclick="chatbot()">Send</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

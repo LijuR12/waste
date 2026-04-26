@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2d6cdf, #00c6ff);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+#loginPage {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginCard {
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: white;
+    color: #2d6cdf;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#app {
+    display: none
+}
+
+.topbar {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container {
+    display: flex
+}
+
+.sidebar {
+    width: 200px;
+    padding: 10px;
+}
+
+.sidebar div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sidebar div:hover {
+    background: white;
+    color: #2d6cdf;
+    border-radius: 8px;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.card {
+    padding: 15px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.slot {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 5px;
+    background: #d4edda;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.slot:hover {
+    background: #28a745;
+    color: white;
+}
+
+#popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#popup.active {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
+/* CHAT */
+
+.chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background: white;
+    color: black;
+    border-radius: 12px;
+}
+
+.chatHeader {
+    background: #2d6cdf;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.chatBody {
+    height: 220px;
+    overflow: auto;
+    padding: 10px;
+}
+
+.chatInput {
+    display: flex;
+}
+
+.chatInput input {
+    flex: 1;
+}
+
+.chatInput button {
+    background: #2d6cdf;
+    color: white;
+}
+
+
+/* DARK MODE */
+
+body.dark {
+    background: #0f172a;
+}
+
+body.dark .glass {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+body.dark .chat {
+    background: #1e293b;
+    color: white;
+}
